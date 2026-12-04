@@ -16,7 +16,7 @@ Helping businesses build powerful, scalable & automated finance-driven web syste
 Most of my work is in private client repositories, so the code isn't public, but the contribution numbers below are live and include that private work.
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=manamil-dev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=manamil-dev&background=0D1117&border=30363D&stroke=30363D&ring=F778BA&fire=FF9F43&currStreakNum=FFFFFF&currStreakLabel=F778BA&sideNums=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub contribution streak">
 </p>
 
 <p align="center">
