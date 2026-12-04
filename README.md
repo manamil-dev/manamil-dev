@@ -20,7 +20,7 @@ Most of my work is in private client repositories, so the code isn't public, but
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manamil-dev&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph">
+<img src="https://ghchart.rshah.org/7aa2f7/manamil-dev" alt="Muhammad Manamil GitHub contribution chart" width="100%">
 </p>
 
 ---
